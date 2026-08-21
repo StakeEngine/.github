@@ -1,1 +1,1 @@
-# We have moved to [Engine.io](github.com/engineio)
+# We have moved to [github.com/engineio](https://www.github.com/engineio)
